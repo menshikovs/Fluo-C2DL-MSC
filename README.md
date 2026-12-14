@@ -38,14 +38,25 @@ See [docs/method.md](docs/method.md).
 The in-sample row was obtained on the same sequences used to train the released models. It is neither independent validation nor an official result, and it is not comparable with the first row. Details: [docs/evaluation.md](docs/evaluation.md).
 
 ## Installation
-Python 3.12.
+Python 3.12 is required; other versions are not supported by the pinned dependencies.
 
 ```
 git clone https://github.com/menshikovs/cell-roi.git
 cd cell-roi
-python -m venv .venv
-.venv\Scripts\activate          # Windows
-source .venv/bin/activate       # Linux (not tested)
+```
+
+Windows:
+
+```
+py -3.12 -m venv .venv
+.venv\Scripts\activate
+```
+
+Linux (not tested):
+
+```
+python3.12 -m venv .venv
+source .venv/bin/activate
 ```
 
 GPU (CUDA 12.8, tested on Windows):
