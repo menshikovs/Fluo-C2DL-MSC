@@ -21,7 +21,10 @@ def main():
         if pid != os.getpid() and psutil.pid_exists(pid) and "python" in psutil.Process(pid).name().lower(): print("ACTIVE PROCESS HOLDS LOCK", pid); sys.exit(3)
     lock.write_text(str(os.getpid())); dev = "cuda"
     data = L.load_data(kind); sampler = L.make_sampler(kind, data); loss_fn = L.make_loss(["fg"])
-    model = L.make_model(); ih = L.init_hash(model); n_par = sum(p.numel() for p in model.parameters()); assert ih == L.INIT_HASH and n_par == 4367641; model.to(dev)
+    model = L.make_model(); ih = L.init_hash(model); n_par = sum(p.numel() for p in model.parameters()); assert n_par == 4367641; model.to(dev)
+    if ih != L.INIT_HASH:
+        assert sys.platform != "win32", "initialisation differs from the released training run"
+        print("WARNING: initial weights differ from the released training run (other platform); results will not match bit for bit", flush=True)
     opt = torch.optim.AdamW(model.parameters(), lr=L.LR, weight_decay=L.WD); sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=L.LR, total_steps=NIT, pct_start=0.1); scaler = torch.amp.GradScaler(enabled=True)
     rng = np.random.default_rng(L.SEED); step = 0; ROWS = []; BH = []; EXP = {}; ck = run / "last.pt"
     if ck.exists():

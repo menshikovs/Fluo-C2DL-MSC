@@ -54,7 +54,7 @@ py -3.12 -m venv .venv
 .venv\Scripts\activate
 ```
 
-Linux (not tested):
+Linux (only the CPU tests have been run):
 
 ```
 python3.12 -m venv .venv

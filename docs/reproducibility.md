@@ -13,5 +13,8 @@ Deterministic settings: cuDNN benchmark off, deterministic algorithms, TF32 off,
 
 The training code here was reorganised from the release code by changing import statements and paths only; its batches match those of the release training for the first 20 steps of each model.
 
+## Linux
+The same seed gives different initial network weights on Linux than on Windows, where the released models were trained. Training there runs with a warning and will not reproduce the released weights bit for bit.
+
 ## Environment
-Tested: Windows 11 x64, Python 3.12, PyTorch 2.8.0 with CUDA 12.8, RTX 5070 Laptop GPU (8 GB). Pinned versions: [requirements.txt](../requirements.txt). Linux has not been tested. The CPU path was executed only on short inputs.
+Tested: Windows 11 x64, Python 3.12, PyTorch 2.8.0 with CUDA 12.8, RTX 5070 Laptop GPU (8 GB). Pinned versions: [requirements.txt](../requirements.txt). On Linux only the automated tests (CPU) have been run; GPU inference and training there are untested. The CPU path was executed only on short inputs.
