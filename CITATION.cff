@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Cell ROI: Complementary Foreground Segmentation and Regional Marker-Guided Cell Tracking"
+version: "1.0.0"
+authors:
+  - family-names: "Meņšikovs"
+    given-names: "Akims"
+    affiliation: "Independent"
+repository-code: "https://github.com/menshikovs/cell-roi"
+license: MIT
+keywords:
+  - cell segmentation
+  - cell tracking
+  - microscopy
+  - bioimage analysis
+  - Cell Tracking Challenge

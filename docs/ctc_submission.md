@@ -17,7 +17,7 @@ python scripts/build_ctc_bundle.py --weights weights --out dist/SW
 A structural check of a result folder: `python -m cellroi.validate INPUT_SEQUENCE RESULT_DIR`. It is this project's own structural check, not an official validator.
 
 ## Status
-Official test evaluation is pending. No ranking, acceptance or official metric is claimed.
+Registration requested; submission pending. No ranking, acceptance or official metric is claimed.
 
 ## Data terms
 The challenge data may not be cloned or redistributed; download it from the challenge site and follow its conditions of use and citation request.

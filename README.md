@@ -35,6 +35,8 @@ See [docs/method.md](docs/method.md).
 | Released weights, **in-sample** (mean of both training sequences) | 0.6999 | 0.9771 | 0.9708 | 0.8385 | 0.8354 |
 | Official test | pending | pending | pending | pending | pending |
 
+Official evaluation status: registration requested; submission pending.
+
 The in-sample row was obtained on the same sequences used to train the released models. It is neither independent validation nor an official result, and it is not comparable with the first row. Details: [docs/evaluation.md](docs/evaluation.md).
 
 ## Installation
@@ -76,9 +78,11 @@ pip install -e .
 `scripts/prepare_software.bat` (or `.sh`) performs the GPU installation including the training, test and figure dependencies.
 
 ## Pretrained weights
-The weights belong to the v1.0.0 release, which is not published yet. Installation and checksums: [docs/weights.md](docs/weights.md).
+The weights are **not publicly available yet**: their redistribution rights have not been confirmed and the v1.0.0 release is not published. Without them the code can be trained from scratch. Installation and checksums: [docs/weights.md](docs/weights.md).
 
 ## Quick start
+Requires the three weight files (see above).
+
 ```
 python scripts/download_weights.py --from-zip CellROI-1.0-Weights.zip
 python -m cellroi.inference --input path/to/sequence --output path/to/results --weights weights
@@ -118,10 +122,32 @@ Parameter-free entry points and the output format for the regular Cell Tracking 
 Dataset-specific model from two training sequences; unknown official held-out quality; no division detection; not for diagnostic use. Full list: [docs/limitations.md](docs/limitations.md), [MODEL_CARD.md](MODEL_CARD.md).
 
 ## Citation
-Citation metadata will be added with the release. For the data, cite the Cell Tracking Challenge as requested on its [datasets page](https://celltrackingchallenge.net/datasets/) (https://doi.org/10.1038/s41592-023-01879-y).
+Citation metadata: [CITATION.cff](CITATION.cff).
+
+```bibtex
+@software{mensikovs_cellroi_2026,
+  author  = {Me{\c{n}}{\v{s}}ikovs, Akims},
+  title   = {Cell {ROI}: Complementary Foreground Segmentation and Regional Marker-Guided Cell Tracking},
+  version = {1.0.0},
+  year    = {2026},
+  url     = {https://github.com/menshikovs/cell-roi}
+}
+```
+
+Work that uses the challenge data should also cite the Cell Tracking Challenge (see Acknowledgements).
 
 ## License
-No license has been selected yet; until then no permission to reuse the code is granted beyond what the law and the hosting terms provide. Third-party components: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+| Material | Terms |
+|---|---|
+| Source code and documentation in this repository | MIT, [LICENSE](LICENSE), copyright (c) 2026 Akims Meņšikovs |
+| Adapted and third-party software | its own licenses, [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
+| Cell Tracking Challenge datasets and annotations | not included; the challenge [conditions of use](https://celltrackingchallenge.net/datasets/) apply |
+| Model weights | not part of this repository and **not covered by the MIT license**; redistribution has not been confirmed, see [docs/weights.md](docs/weights.md) |
 
 ## Acknowledgements
-The training data are provided by the Cell Tracking Challenge; the Fluo-C2DL-MSC data were contributed by Dr. F. Prósper (Cell Therapy Laboratory, CIMA, Pamplona).
+The data used to develop and train Cell ROI come from the [Cell Tracking Challenge](https://celltrackingchallenge.net/). The Fluo-C2DL-MSC dataset was provided by Dr. F. Prósper, Cell Therapy Laboratory, Center for Applied Medical Research (CIMA), Pamplona, Spain.
+
+* M. Maška, V. Ulman, P. Delgado-Rodriguez et al. The Cell Tracking Challenge: 10 years of objective benchmarking. *Nature Methods* 20, 1010-1020 (2023). https://doi.org/10.1038/s41592-023-01879-y
+* V. Ulman, M. Maška, K. E. G. Magnusson et al. An objective comparison of cell-tracking algorithms. *Nature Methods* 14, 1141-1152 (2017). https://doi.org/10.1038/nmeth.4473
+
+Project author: Akims Meņšikovs (independent). Maintainer: [menshikovs](https://github.com/menshikovs).

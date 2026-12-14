@@ -1,5 +1,7 @@
 # Third-party notices
 
+The MIT license in [LICENSE](LICENSE) applies to the project's own source code and documentation. The material listed here keeps its own license. All licenses listed are permissive or are used only as separately installed libraries, and are compatible with distributing the project code under MIT.
+
 ## Adapted source code (included in this repository)
 
 ### soft-clDice
@@ -22,8 +24,8 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 | PyTorch | 2.8.0 | pytorch.org | BSD-3-Clause | Copyright (c) 2016- Facebook, Inc (Adam Paszke) and others |
 | NumPy | 2.5.5 | numpy.org | BSD-3-Clause and others | Copyright (c) 2005-2025, NumPy Developers |
 | SciPy | 1.18.1 | scipy.org | BSD-3-Clause | Copyright (c) 2001-2002 Enthought, Inc., 2003- SciPy Developers |
-| scikit-image | 0.26.0 | scikit-image.org | BSD-3-Clause (some files under other permissive licenses) | scikit-image team; see package license |
-| opencv-python-headless | 5.1.0.95 | github.com/opencv/opencv-python | Apache-2.0 (OpenCV); packaging MIT | OpenCV team and contributors; see package license files |
+| scikit-image | 0.26.0 | scikit-image.org | BSD-3-Clause (some files under other permissive licenses) | Copyright 2009-2022 the scikit-image team |
+| opencv-python-headless | 5.1.0.95 | github.com/opencv/opencv-python | Apache-2.0 (OpenCV); packaging MIT | OpenCV team; packaging Copyright (c) Olli-Pekka Heinisuo |
 | tifffile | 2026.11.26 | github.com/cgohlke/tifffile | BSD-3-Clause | Copyright (c) 2008-2026, Christoph Gohlke |
 | imagecodecs | 2026.11.11 | github.com/cgohlke/imagecodecs | BSD-3-Clause; bundles codec libraries with their own licenses | Copyright (c) 2008-2026, Christoph Gohlke |
 | psutil (training) | 7.2.2 | github.com/giampaolo/psutil | BSD-3-Clause | Copyright (c) 2009, Jay Loden, Dave Daeschler, Giampaolo Rodola |
@@ -32,7 +34,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 | matplotlib (optional) | 3.11.2 | matplotlib.org | Matplotlib license (PSF-based) | Matplotlib Development Team |
 | Pillow (via scikit-image; figures) | 13.0.0 | python-pillow.org | MIT-CMU | Secret Labs AB, Fredrik Lundh, Jeffrey A. Clark and contributors |
 
-Binary wheels may bundle further libraries (for example CUDA components in PyTorch) under their own terms.
+Binary wheels may bundle further libraries (for example CUDA components in PyTorch, FFmpeg under the LGPL in OpenCV wheels) under their own terms.
 
 ## Not included
 The Cell Tracking Challenge evaluation tools and datasets are not redistributed. No pretrained third-party weights are used.

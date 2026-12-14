@@ -1,6 +1,6 @@
 # Model weights
 
-The weights are not part of the git history. They are prepared as the release asset `CellROI-1.0-Weights.zip` of version v1.0.0, which is **not published yet**.
+The weights are not part of the git history. They are intended to be distributed as the release asset `CellROI-1.0-Weights.zip` of version v1.0.0. They are **not publicly available yet**.
 
 | File | SHA-256 |
 |---|---|
@@ -18,4 +18,4 @@ Manually: unpack the three `.pt` files into `weights/` and compare the checksums
 The loader uses `torch.load(..., weights_only=True)`. Inference never downloads anything.
 
 ## Terms
-Terms of redistribution for the weights have not been decided yet. The weights were trained on Cell Tracking Challenge data, whose conditions of use apply to the data and may affect use of derived models.
+The MIT license of this repository covers the source code and documentation, **not the model weights**. Redistribution rights for the weights have not been confirmed. They were trained on Cell Tracking Challenge data, whose [conditions of use](https://celltrackingchallenge.net/datasets/) require permission for public non-challenge scientific use and for commercial use of the datasets, and do not mention trained models.

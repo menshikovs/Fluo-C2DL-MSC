@@ -25,4 +25,4 @@ A development variant outside this release (E2-R1-V12) reached SEG 0.6182. It is
 These are in-sample results obtained on the same sequences used to train the released models. They are not independent validation or official test results.
 
 ## C. Official test
-Pending submission and independent evaluation by the Cell Tracking Challenge organizers.
+Registration requested; submission pending. No official metrics exist yet.
