@@ -7,7 +7,7 @@ authors:
   - family-names: "Meņšikovs"
     given-names: "Akims"
     affiliation: "Independent"
-repository-code: "https://github.com/menshikovs/cell-roi"
+repository-code: "https://github.com/menshikovs/Fluo-C2DL-MSC"
 license: MIT
 keywords:
   - cell segmentation

@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from cellroi.weights import RELEASE_WEIGHTS, sha256_file  # noqa: E402
 
-URL = "https://github.com/menshikovs/cell-roi/releases/download/v1.0.0/CellROI-1.0-Weights.zip"
+URL = "https://github.com/menshikovs/Fluo-C2DL-MSC/releases/download/v1.0.0/CellROI-1.0-Weights.zip"
 ARCHIVE_SHA256 = "6f86ecb8a44b9c81bea0b491c483dbd889b2adcfc64e4fc4832b8aa84abf50d1"
 
 

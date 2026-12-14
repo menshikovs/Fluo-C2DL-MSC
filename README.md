@@ -43,8 +43,8 @@ The in-sample row was obtained on the same sequences used to train the released 
 Python 3.12 is required; other versions are not supported by the pinned dependencies.
 
 ```
-git clone https://github.com/menshikovs/cell-roi.git
-cd cell-roi
+git clone https://github.com/menshikovs/Fluo-C2DL-MSC.git
+cd Fluo-C2DL-MSC
 ```
 
 Windows:
@@ -130,7 +130,7 @@ Citation metadata: [CITATION.cff](CITATION.cff).
   title   = {Cell {ROI}: Complementary Foreground Segmentation and Regional Marker-Guided Cell Tracking},
   version = {1.0.0},
   year    = {2026},
-  url     = {https://github.com/menshikovs/cell-roi}
+  url     = {https://github.com/menshikovs/Fluo-C2DL-MSC}
 }
 ```
 
