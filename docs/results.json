@@ -1,0 +1,19 @@
+{
+  "historical_loso": {
+    "protocol": "two folds (train on one sequence, evaluate on the other) x three seeds; mean of six runs; development models, not the released weights",
+    "rows": {
+      "U24": {"SEG": 0.5850, "DET": 0.9259, "TRA": 0.9120, "OP_CSB": 0.7554, "OP_CTB": 0.7485},
+      "U24 + B0/F2": {"SEG": 0.6042, "DET": 0.9204, "TRA": 0.9072, "OP_CSB": 0.7623, "OP_CTB": 0.7557},
+      "R1-V12": {"SEG": 0.6174, "DET": 0.9266, "TRA": 0.9135, "OP_CSB": 0.7720, "OP_CTB": 0.7655}
+    }
+  },
+  "full_training_in_sample": {
+    "protocol": "released weights evaluated on the sequences they were trained on; not validation, not test",
+    "rows": {
+      "Sequence 01": {"SEG": 0.6639, "DET": 0.9696, "TRA": 0.9621, "OP_CSB": 0.8167, "OP_CTB": 0.8130},
+      "Sequence 02": {"SEG": 0.7360, "DET": 0.9846, "TRA": 0.9795, "OP_CSB": 0.8603, "OP_CTB": 0.8578},
+      "Mean": {"SEG": 0.6999, "DET": 0.9771, "TRA": 0.9708, "OP_CSB": 0.8385, "OP_CTB": 0.8354}
+    }
+  },
+  "official_test": "pending: not yet evaluated by the Cell Tracking Challenge organizers"
+}

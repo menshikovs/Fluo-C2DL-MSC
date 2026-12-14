@@ -1,0 +1,43 @@
+{
+  "common": {
+    "architecture": "U-Net UNet(in=1, width=24, depth=4, heads={fg:1}), widths [24,48,96,192,384], GroupNorm, GELU",
+    "parameters": 4367641,
+    "init": "torch.manual_seed(0), PyTorch default",
+    "init_hash": "1af17e849ac01925",
+    "seed": 0,
+    "steps": 6000,
+    "batch": 8,
+    "patch": 320,
+    "optimizer": "AdamW peak lr 2e-3, weight_decay 1e-4",
+    "schedule": "OneCycleLR total_steps=6000, pct_start 0.1",
+    "grad_clip": 5.0,
+    "precision": "AMP FP16 + GradScaler",
+    "weights": "final (step 6000), no selection",
+    "rng": "numpy default_rng(0) batch stream; torch.manual_seed(0) before the loop",
+    "loss": "weighted BCE + Dice (cellroi_v5 'fg' loss), IGNORE label 255 excluded",
+    "augmentation": "historical policy N, manifest A4",
+    "sequence_sampling": "P(seq01)=P(seq02)=0.5 per batch slot, then the historical per-sequence sampling"
+  },
+  "u24": {
+    "recipe": "historical v7 P320_b8_N",
+    "supervision": "gold+silver masked (Gold/Silver/Ignore)",
+    "sampler": "E0 crop centres"
+  },
+  "gms25": {
+    "recipe": "historical v39 GMS25 (Gold-guided)",
+    "supervision": "gold+silver masked",
+    "sampler": "E0 batch, 2 of 8 slots replaced by Gold-guided patches (N_GUIDED=2, MAXTRY 8, gold weight 0.99)",
+    "guided_sequence_sampling": "P=0.5 per guided patch from the guided RNG",
+    "guide_seed": [
+      39,
+      20261201,
+      0
+    ],
+    "guide_seed_note": "historical seed was [39,20261201,int(train_seq)]; the combined set has no train_seq, so 0 is used"
+  },
+  "b0": {
+    "recipe": "historical v24 marker network B0",
+    "supervision": "binary TRA>0 (weight-1 valid source, IGNORE elsewhere)",
+    "sampler": "E0 centres on target==1 (TRA-centred), masked BCE+Dice"
+  }
+}

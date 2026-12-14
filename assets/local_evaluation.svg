@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 692" width="900" height="692" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Local evaluation under two different protocols">
+<title>Local evaluation under two different protocols</title>
+<rect width="900" height="692" fill="#ffffff"/>
+<text x="70" y="28" font-size="15" fill="#191919" text-anchor="start" font-weight="600">A. Development: cross-sequence evaluation</text>
+<text x="70" y="47" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Train on one sequence, test on the other; 3 seeds x 2 folds. Development models.</text>
+<line x1="70" x2="850" y1="260.66666666666663" y2="260.66666666666663" stroke="#d9d9d6" stroke-width="1"/>
+<text x="60" y="264.66666666666663" font-size="11" fill="#666666" text-anchor="end" font-weight="400">0.6</text>
+<line x1="70" x2="850" y1="214.0" y2="214.0" stroke="#d9d9d6" stroke-width="1"/>
+<text x="60" y="218.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">0.7</text>
+<line x1="70" x2="850" y1="167.33333333333331" y2="167.33333333333331" stroke="#d9d9d6" stroke-width="1"/>
+<text x="60" y="171.33333333333331" font-size="11" fill="#666666" text-anchor="end" font-weight="400">0.8</text>
+<line x1="70" x2="850" y1="120.66666666666666" y2="120.66666666666666" stroke="#d9d9d6" stroke-width="1"/>
+<text x="60" y="124.66666666666666" font-size="11" fill="#666666" text-anchor="end" font-weight="400">0.9</text>
+<line x1="70" x2="850" y1="74.0" y2="74.0" stroke="#d9d9d6" stroke-width="1"/>
+<text x="60" y="78.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">1.0</text>
+<circle cx="76" cy="62" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="88" y="66" font-size="12" fill="#191919" text-anchor="start" font-weight="400">U24</text>
+<circle cx="128.0" cy="267.6666666666667" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="284.0" cy="108.58000000000001" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="440.0" cy="115.06666666666665" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="596.0" cy="188.14666666666668" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="752.0" cy="191.36666666666665" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<rect x="220.5" y="56.5" width="11" height="11" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="238" y="66" font-size="12" fill="#191919" text-anchor="start" font-weight="400">U24 + B0/F2</text>
+<rect x="142.5" y="253.2066666666667" width="11" height="11" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="298.5" y="105.64666666666668" width="11" height="11" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="454.5" y="111.80666666666667" width="11" height="11" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="610.5" y="179.42666666666668" width="11" height="11" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="766.5" y="182.50666666666666" width="11" height="11" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<path d="M376 55 L383 67 L369 67 Z" fill="#00a888" stroke="#ffffff" stroke-width="2"/>
+<text x="388" y="66" font-size="12" fill="#191919" text-anchor="start" font-weight="400">R1-V12</text>
+<path d="M168.0 245.54666666666668 L175.0 257.5466666666667 L161.0 257.5466666666667 Z" fill="#00a888" stroke="#ffffff" stroke-width="2"/>
+<path d="M324.0 101.25333333333334 L331.0 113.25333333333334 L317.0 113.25333333333334 Z" fill="#00a888" stroke="#ffffff" stroke-width="2"/>
+<path d="M480.0 107.36666666666667 L487.0 119.36666666666667 L473.0 119.36666666666667 Z" fill="#00a888" stroke="#ffffff" stroke-width="2"/>
+<path d="M636.0 173.39999999999998 L643.0 185.39999999999998 L629.0 185.39999999999998 Z" fill="#00a888" stroke="#ffffff" stroke-width="2"/>
+<path d="M792.0 176.43333333333334 L799.0 188.43333333333334 L785.0 188.43333333333334 Z" fill="#00a888" stroke="#ffffff" stroke-width="2"/>
+<text x="148.0" y="314" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">SEG</text>
+<text x="304.0" y="314" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">DET</text>
+<text x="460.0" y="314" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">TRA</text>
+<text x="616.0" y="314" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">OP_CSB</text>
+<text x="772.0" y="314" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">OP_CTB</text>
+<line x1="20" x2="880" y1="330" y2="330" stroke="#191919" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="70" y="366" font-size="15" fill="#191919" text-anchor="start" font-weight="600">B. Released weights: in-sample</text>
+<text x="70" y="385" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Evaluated on their own training sequences. Not validation; not comparable with panel A.</text>
+<line x1="70" x2="850" y1="598.6666666666666" y2="598.6666666666666" stroke="#d9d9d6" stroke-width="1"/>
+<text x="60" y="602.6666666666666" font-size="11" fill="#666666" text-anchor="end" font-weight="400">0.6</text>
+<line x1="70" x2="850" y1="552.0" y2="552.0" stroke="#d9d9d6" stroke-width="1"/>
+<text x="60" y="556.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">0.7</text>
+<line x1="70" x2="850" y1="505.3333333333333" y2="505.3333333333333" stroke="#d9d9d6" stroke-width="1"/>
+<text x="60" y="509.3333333333333" font-size="11" fill="#666666" text-anchor="end" font-weight="400">0.8</text>
+<line x1="70" x2="850" y1="458.66666666666663" y2="458.66666666666663" stroke="#d9d9d6" stroke-width="1"/>
+<text x="60" y="462.66666666666663" font-size="11" fill="#666666" text-anchor="end" font-weight="400">0.9</text>
+<line x1="70" x2="850" y1="412.0" y2="412.0" stroke="#d9d9d6" stroke-width="1"/>
+<text x="60" y="416.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">1.0</text>
+<circle cx="76" cy="400" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="88" y="404" font-size="12" fill="#191919" text-anchor="start" font-weight="400">Sequence 01</text>
+<circle cx="128.0" cy="568.8466666666666" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="284.0" cy="426.18666666666667" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="440.0" cy="429.68666666666667" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="596.0" cy="497.54" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="752.0" cy="499.2666666666667" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<rect x="220.5" y="394.5" width="11" height="11" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="238" y="404" font-size="12" fill="#191919" text-anchor="start" font-weight="400">Sequence 02</text>
+<rect x="142.5" y="529.7" width="11" height="11" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="298.5" y="413.68666666666667" width="11" height="11" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="454.5" y="416.06666666666666" width="11" height="11" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="610.5" y="471.6933333333334" width="11" height="11" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="766.5" y="472.86" width="11" height="11" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<path d="M376 393 L383 405 L369 405 Z" fill="#00a888" stroke="#ffffff" stroke-width="2"/>
+<text x="388" y="404" font-size="12" fill="#191919" text-anchor="start" font-weight="400">Mean</text>
+<path d="M168.0 545.0466666666666 L175.0 557.0466666666666 L161.0 557.0466666666666 Z" fill="#00a888" stroke="#ffffff" stroke-width="2"/>
+<path d="M324.0 415.68666666666667 L331.0 427.68666666666667 L317.0 427.68666666666667 Z" fill="#00a888" stroke="#ffffff" stroke-width="2"/>
+<path d="M480.0 418.62666666666667 L487.0 430.62666666666667 L473.0 430.62666666666667 Z" fill="#00a888" stroke="#ffffff" stroke-width="2"/>
+<path d="M636.0 480.3666666666667 L643.0 492.3666666666667 L629.0 492.3666666666667 Z" fill="#00a888" stroke="#ffffff" stroke-width="2"/>
+<path d="M792.0 481.81333333333333 L799.0 493.81333333333333 L785.0 493.81333333333333 Z" fill="#00a888" stroke="#ffffff" stroke-width="2"/>
+<text x="148.0" y="652" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">SEG</text>
+<text x="304.0" y="652" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">DET</text>
+<text x="460.0" y="652" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">TRA</text>
+<text x="616.0" y="652" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">OP_CSB</text>
+<text x="772.0" y="652" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">OP_CTB</text>
+<text x="450" y="678" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">The value axis starts at 0.55. Exact values: docs/evaluation.md. Official test results: pending.</text>
+</svg>

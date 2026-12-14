@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" width="900" height="720" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Cell ROI inference architecture">
+<title>Cell ROI inference architecture</title>
+<rect width="900" height="720" fill="#ffffff"/>
+<text x="450" y="30" font-size="18" fill="#191919" text-anchor="middle" font-weight="600">Cell ROI 1.0 inference</text>
+<rect x="320" y="48" width="260" height="46" rx="6" fill="#fbfbfa" stroke="#d9d9d6"/>
+<rect x="320" y="48" width="5" height="46" rx="2" fill="#666666"/>
+<text x="450.0" y="67.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Microscopy frame (16-bit)</text>
+<text x="450.0" y="85.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">per-frame intensity normalisation</text>
+<rect x="40" y="146" width="250" height="74" rx="6" fill="#fbfbfa" stroke="#d9d9d6"/>
+<rect x="40" y="146" width="5" height="74" rx="2" fill="#257de0"/>
+<text x="165.0" y="170.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">U24</text>
+<text x="165.0" y="188.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">primary foreground, Pu</text>
+<text x="165.0" y="206.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">4,367,641 parameters</text>
+<rect x="325" y="146" width="250" height="74" rx="6" fill="#fbfbfa" stroke="#d9d9d6"/>
+<rect x="325" y="146" width="5" height="74" rx="2" fill="#f47230"/>
+<text x="450.0" y="170.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">B0</text>
+<text x="450.0" y="188.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">regional markers, Pm</text>
+<text x="450.0" y="206.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">4,367,641 parameters</text>
+<rect x="610" y="146" width="250" height="74" rx="6" fill="#fbfbfa" stroke="#d9d9d6"/>
+<rect x="610" y="146" width="5" height="74" rx="2" fill="#00a888"/>
+<text x="735.0" y="170.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">GMS25</text>
+<text x="735.0" y="188.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">gold-guided complementary foreground, Pg</text>
+<text x="735.0" y="206.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">4,367,641 parameters</text>
+<path d="M450 94 L450 120 L165 120 L165 146" fill="none" stroke="#666666" stroke-width="1.5"/>
+<path d="M165 146 L161 138 L169 138 Z" fill="#666666"/>
+<path d="M450 94 L450 120 L450 120 L450 146" fill="none" stroke="#666666" stroke-width="1.5"/>
+<path d="M450 146 L446 138 L454 138 Z" fill="#666666"/>
+<path d="M450 94 L450 120 L735 120 L735 146" fill="none" stroke="#666666" stroke-width="1.5"/>
+<path d="M735 146 L731 138 L739 138 Z" fill="#666666"/>
+<rect x="150" y="262" width="390" height="62" rx="6" fill="#fbfbfa" stroke="#d9d9d6"/>
+<rect x="150" y="262" width="5" height="62" rx="2" fill="#f47230"/>
+<text x="345.0" y="289.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Adaptive F2 reconstruction</text>
+<text x="345.0" y="307.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">markers from Pm, watershed and region merging on Pu</text>
+<path d="M165 220 L165 262" fill="none" stroke="#257de0" stroke-width="1.5"/>
+<path d="M165 262 L161 254 L169 254 Z" fill="#257de0"/>
+<path d="M450 220 L450 262" fill="none" stroke="#f47230" stroke-width="1.5"/>
+<path d="M450 262 L446 254 L454 254 Z" fill="#f47230"/>
+<rect x="260" y="366" width="390" height="62" rx="6" fill="#fbfbfa" stroke="#d9d9d6"/>
+<rect x="260" y="366" width="5" height="62" rx="2" fill="#00a888"/>
+<text x="455.0" y="393.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">V12 complementary expansion</text>
+<text x="455.0" y="411.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">adds Pg-supported pixels to existing instances</text>
+<path d="M345 324 L345 366" fill="none" stroke="#666666" stroke-width="1.5"/>
+<path d="M345 366 L341 358 L349 358 Z" fill="#666666"/>
+<path d="M735 220 L735 397 L650 397" fill="none" stroke="#00a888" stroke-width="1.5"/>
+<path d="M650 397 L658 401 L658 393 Z" fill="#00a888"/>
+<path d="M90 220 L90 397 L260 397" fill="none" stroke="#257de0" stroke-width="1.5"/>
+<path d="M260 397 L252 393 L252 401 Z" fill="#257de0"/>
+<rect x="300" y="462" width="310" height="46" rx="6" fill="#fbfbfa" stroke="#d9d9d6"/>
+<rect x="300" y="462" width="5" height="46" rx="2" fill="#666666"/>
+<text x="455.0" y="481.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Field-of-interest filter</text>
+<text x="455.0" y="499.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">50 px border</text>
+<path d="M455 428 L455 462" fill="none" stroke="#666666" stroke-width="1.5"/>
+<path d="M455 462 L451 454 L459 454 Z" fill="#666666"/>
+<rect x="300" y="542" width="310" height="46" rx="6" fill="#fbfbfa" stroke="#d9d9d6"/>
+<rect x="300" y="542" width="5" height="46" rx="2" fill="#666666"/>
+<text x="455.0" y="561.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Frame-to-frame tracking</text>
+<text x="455.0" y="579.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">assignment on overlap, distance, shape</text>
+<path d="M455 508 L455 542" fill="none" stroke="#666666" stroke-width="1.5"/>
+<path d="M455 542 L451 534 L459 534 Z" fill="#666666"/>
+<rect x="300" y="622" width="310" height="46" rx="6" fill="#fbfbfa" stroke="#d9d9d6"/>
+<rect x="300" y="622" width="5" height="46" rx="2" fill="#666666"/>
+<text x="455.0" y="641.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Instance masks and track records</text>
+<text x="455.0" y="659.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">maskTTT.tif, res_track.txt</text>
+<path d="M455 588 L455 622" fill="none" stroke="#666666" stroke-width="1.5"/>
+<path d="M455 622 L451 614 L459 614 Z" fill="#666666"/>
+<text x="450" y="700" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">Three networks of the same U-Net architecture: 13,102,923 trainable parameters in total.</text>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "release": "Cell ROI 1.0 - Fluo-C2DL-MSC Edition",
+  "dataset": "Fluo-C2DL-MSC",
+  "tile": 320,
+  "stride": 160,
+  "batch": 8,
+  "foi_margin": 50,
+  "adaptive_f2": {
+    "seed": 0.575,
+    "low": 0.35,
+    "level": 3
+  },
+  "size_floor": {
+    "floor": 1265.08,
+    "typical": 11239.0,
+    "min_component_area": 150,
+    "estimator": "area-weighted median component area of FULL-U24 probability > 0.5 over the input sequence"
+  }
+}

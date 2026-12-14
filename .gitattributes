@@ -1,0 +1,2 @@
+# Keep bytes exactly as committed: several files are byte-identical copies of the frozen release.
+* -text
